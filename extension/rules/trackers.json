@@ -1,0 +1,626 @@
+[
+ {
+  "id": 1001,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "requestDomains": [
+    "google-analytics.com"
+   ],
+   "domainType": "thirdParty",
+   "resourceTypes": [
+    "script",
+    "image",
+    "xmlhttprequest",
+    "sub_frame",
+    "stylesheet",
+    "media",
+    "ping",
+    "font",
+    "other"
+   ]
+  }
+ },
+ {
+  "id": 1002,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "requestDomains": [
+    "googletagmanager.com"
+   ],
+   "domainType": "thirdParty",
+   "resourceTypes": [
+    "script",
+    "image",
+    "xmlhttprequest",
+    "sub_frame",
+    "stylesheet",
+    "media",
+    "ping",
+    "font",
+    "other"
+   ]
+  }
+ },
+ {
+  "id": 1003,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "requestDomains": [
+    "scorecardresearch.com"
+   ],
+   "domainType": "thirdParty",
+   "resourceTypes": [
+    "script",
+    "image",
+    "xmlhttprequest",
+    "sub_frame",
+    "stylesheet",
+    "media",
+    "ping",
+    "font",
+    "other"
+   ]
+  }
+ },
+ {
+  "id": 1004,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "requestDomains": [
+    "quantserve.com"
+   ],
+   "domainType": "thirdParty",
+   "resourceTypes": [
+    "script",
+    "image",
+    "xmlhttprequest",
+    "sub_frame",
+    "stylesheet",
+    "media",
+    "ping",
+    "font",
+    "other"
+   ]
+  }
+ },
+ {
+  "id": 1005,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "requestDomains": [
+    "hotjar.com"
+   ],
+   "domainType": "thirdParty",
+   "resourceTypes": [
+    "script",
+    "image",
+    "xmlhttprequest",
+    "sub_frame",
+    "stylesheet",
+    "media",
+    "ping",
+    "font",
+    "other"
+   ]
+  }
+ },
+ {
+  "id": 1006,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "requestDomains": [
+    "mixpanel.com"
+   ],
+   "domainType": "thirdParty",
+   "resourceTypes": [
+    "script",
+    "image",
+    "xmlhttprequest",
+    "sub_frame",
+    "stylesheet",
+    "media",
+    "ping",
+    "font",
+    "other"
+   ]
+  }
+ },
+ {
+  "id": 1007,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "requestDomains": [
+    "segment.io"
+   ],
+   "domainType": "thirdParty",
+   "resourceTypes": [
+    "script",
+    "image",
+    "xmlhttprequest",
+    "sub_frame",
+    "stylesheet",
+    "media",
+    "ping",
+    "font",
+    "other"
+   ]
+  }
+ },
+ {
+  "id": 1008,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "requestDomains": [
+    "segment.com"
+   ],
+   "domainType": "thirdParty",
+   "resourceTypes": [
+    "script",
+    "image",
+    "xmlhttprequest",
+    "sub_frame",
+    "stylesheet",
+    "media",
+    "ping",
+    "font",
+    "other"
+   ]
+  }
+ },
+ {
+  "id": 1009,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "requestDomains": [
+    "fullstory.com"
+   ],
+   "domainType": "thirdParty",
+   "resourceTypes": [
+    "script",
+    "image",
+    "xmlhttprequest",
+    "sub_frame",
+    "stylesheet",
+    "media",
+    "ping",
+    "font",
+    "other"
+   ]
+  }
+ },
+ {
+  "id": 1010,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "requestDomains": [
+    "mouseflow.com"
+   ],
+   "domainType": "thirdParty",
+   "resourceTypes": [
+    "script",
+    "image",
+    "xmlhttprequest",
+    "sub_frame",
+    "stylesheet",
+    "media",
+    "ping",
+    "font",
+    "other"
+   ]
+  }
+ },
+ {
+  "id": 1011,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "requestDomains": [
+    "crazyegg.com"
+   ],
+   "domainType": "thirdParty",
+   "resourceTypes": [
+    "script",
+    "image",
+    "xmlhttprequest",
+    "sub_frame",
+    "stylesheet",
+    "media",
+    "ping",
+    "font",
+    "other"
+   ]
+  }
+ },
+ {
+  "id": 1012,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "requestDomains": [
+    "chartbeat.com"
+   ],
+   "domainType": "thirdParty",
+   "resourceTypes": [
+    "script",
+    "image",
+    "xmlhttprequest",
+    "sub_frame",
+    "stylesheet",
+    "media",
+    "ping",
+    "font",
+    "other"
+   ]
+  }
+ },
+ {
+  "id": 1013,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "requestDomains": [
+    "newrelic.com"
+   ],
+   "domainType": "thirdParty",
+   "resourceTypes": [
+    "script",
+    "image",
+    "xmlhttprequest",
+    "sub_frame",
+    "stylesheet",
+    "media",
+    "ping",
+    "font",
+    "other"
+   ]
+  }
+ },
+ {
+  "id": 1014,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "requestDomains": [
+    "optimizely.com"
+   ],
+   "domainType": "thirdParty",
+   "resourceTypes": [
+    "script",
+    "image",
+    "xmlhttprequest",
+    "sub_frame",
+    "stylesheet",
+    "media",
+    "ping",
+    "font",
+    "other"
+   ]
+  }
+ },
+ {
+  "id": 1015,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "requestDomains": [
+    "bat.bing.com"
+   ],
+   "domainType": "thirdParty",
+   "resourceTypes": [
+    "script",
+    "image",
+    "xmlhttprequest",
+    "sub_frame",
+    "stylesheet",
+    "media",
+    "ping",
+    "font",
+    "other"
+   ]
+  }
+ },
+ {
+  "id": 1016,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "requestDomains": [
+    "clarity.ms"
+   ],
+   "domainType": "thirdParty",
+   "resourceTypes": [
+    "script",
+    "image",
+    "xmlhttprequest",
+    "sub_frame",
+    "stylesheet",
+    "media",
+    "ping",
+    "font",
+    "other"
+   ]
+  }
+ },
+ {
+  "id": 1017,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "requestDomains": [
+    "branch.io"
+   ],
+   "domainType": "thirdParty",
+   "resourceTypes": [
+    "script",
+    "image",
+    "xmlhttprequest",
+    "sub_frame",
+    "stylesheet",
+    "media",
+    "ping",
+    "font",
+    "other"
+   ]
+  }
+ },
+ {
+  "id": 1018,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "requestDomains": [
+    "appsflyer.com"
+   ],
+   "domainType": "thirdParty",
+   "resourceTypes": [
+    "script",
+    "image",
+    "xmlhttprequest",
+    "sub_frame",
+    "stylesheet",
+    "media",
+    "ping",
+    "font",
+    "other"
+   ]
+  }
+ },
+ {
+  "id": 1019,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "requestDomains": [
+    "adjust.com"
+   ],
+   "domainType": "thirdParty",
+   "resourceTypes": [
+    "script",
+    "image",
+    "xmlhttprequest",
+    "sub_frame",
+    "stylesheet",
+    "media",
+    "ping",
+    "font",
+    "other"
+   ]
+  }
+ },
+ {
+  "id": 1020,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "requestDomains": [
+    "amplitude.com"
+   ],
+   "domainType": "thirdParty",
+   "resourceTypes": [
+    "script",
+    "image",
+    "xmlhttprequest",
+    "sub_frame",
+    "stylesheet",
+    "media",
+    "ping",
+    "font",
+    "other"
+   ]
+  }
+ },
+ {
+  "id": 1021,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "requestDomains": [
+    "heap.io"
+   ],
+   "domainType": "thirdParty",
+   "resourceTypes": [
+    "script",
+    "image",
+    "xmlhttprequest",
+    "sub_frame",
+    "stylesheet",
+    "media",
+    "ping",
+    "font",
+    "other"
+   ]
+  }
+ },
+ {
+  "id": 1022,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "requestDomains": [
+    "krxd.net"
+   ],
+   "domainType": "thirdParty",
+   "resourceTypes": [
+    "script",
+    "image",
+    "xmlhttprequest",
+    "sub_frame",
+    "stylesheet",
+    "media",
+    "ping",
+    "font",
+    "other"
+   ]
+  }
+ },
+ {
+  "id": 1023,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "requestDomains": [
+    "bluekai.com"
+   ],
+   "domainType": "thirdParty",
+   "resourceTypes": [
+    "script",
+    "image",
+    "xmlhttprequest",
+    "sub_frame",
+    "stylesheet",
+    "media",
+    "ping",
+    "font",
+    "other"
+   ]
+  }
+ },
+ {
+  "id": 1024,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "requestDomains": [
+    "demdex.net"
+   ],
+   "domainType": "thirdParty",
+   "resourceTypes": [
+    "script",
+    "image",
+    "xmlhttprequest",
+    "sub_frame",
+    "stylesheet",
+    "media",
+    "ping",
+    "font",
+    "other"
+   ]
+  }
+ },
+ {
+  "id": 1025,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "requestDomains": [
+    "omtrdc.net"
+   ],
+   "domainType": "thirdParty",
+   "resourceTypes": [
+    "script",
+    "image",
+    "xmlhttprequest",
+    "sub_frame",
+    "stylesheet",
+    "media",
+    "ping",
+    "font",
+    "other"
+   ]
+  }
+ },
+ {
+  "id": 1026,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "requestDomains": [
+    "everesttech.net"
+   ],
+   "domainType": "thirdParty",
+   "resourceTypes": [
+    "script",
+    "image",
+    "xmlhttprequest",
+    "sub_frame",
+    "stylesheet",
+    "media",
+    "ping",
+    "font",
+    "other"
+   ]
+  }
+ }
+]

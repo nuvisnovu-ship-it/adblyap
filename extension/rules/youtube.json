@@ -1,0 +1,70 @@
+[
+ {
+  "id": 2001,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "||youtube.com/api/stats/ads",
+   "resourceTypes": [
+    "xmlhttprequest",
+    "image",
+    "ping",
+    "other",
+    "script"
+   ]
+  }
+ },
+ {
+  "id": 2002,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "||youtube.com/pagead/",
+   "resourceTypes": [
+    "xmlhttprequest",
+    "image",
+    "ping",
+    "other",
+    "script"
+   ]
+  }
+ },
+ {
+  "id": 2003,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "||youtube.com/get_midroll_",
+   "resourceTypes": [
+    "xmlhttprequest",
+    "image",
+    "ping",
+    "other",
+    "script"
+   ]
+  }
+ },
+ {
+  "id": 2004,
+  "priority": 1,
+  "action": {
+   "type": "block"
+  },
+  "condition": {
+   "urlFilter": "||youtube.com/ptracking",
+   "resourceTypes": [
+    "xmlhttprequest",
+    "image",
+    "ping",
+    "other",
+    "script"
+   ]
+  }
+ }
+]

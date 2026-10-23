@@ -1,0 +1,36 @@
+name: Actualizar listas de bloqueo
+
+on:
+  schedule:
+    - cron: '0 6 1 * *'      # el día 1 de cada mes
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Regenerar reglas
+        run: |
+          pip install pillow
+          npm install --no-save @adguard/dnr-rulesets
+          python tools/build_rules.py
+          python tools/sync_android_assets.py
+          python tools/validate_extension.py
+      - name: Abrir Pull Request
+        uses: peter-evans/create-pull-request@v6
+        with:
+          branch: actualizar-listas
+          title: 'Actualizar listas de bloqueo'
+          commit-message: 'Actualizar listas de bloqueo (AdGuard)'
+          body: 'Listas regeneradas automáticamente con tools/build_rules.py.'
