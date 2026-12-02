@@ -72,7 +72,6 @@
 2adultflashgames.com/img/677x250_
 2ch-c.net/click.php
 2ch-c.net/mgs/
-2game.info/ad/failed_ad_view.js
 2merkato.com/images/banners/
 2v2.io/ads/
 2watchmygf.com/spot/
@@ -101,6 +100,7 @@
 48dreams.com/player/adstype/advmaker.php
 4gamer.net/css/pr/SP_topjack.css
 4gay.fans/fans.js
+4khd.com/interstitial.js
 4kporn.xxx/static/js/sj.js
 4pna.com/clientscript/kr_scripts/rbs_scripts/rbs_banner_sender.min.js
 4pornhd.com/nb/
@@ -140,6 +140,7 @@
 7themes.su/sw.js
 7tv.de/service/log/
 80.lv/api/promos?
+80.lv/api/updpromos
 83.222.115.150/?type=
 88la.la/ack?s=
 88la.la/bid?url=
@@ -149,6 +150,7 @@
 8muses.com/banner/
 8teenxxx.com/adboom.php
 91.116.142.114/iframeNOTICIA2016/
+91cg1.com/view-stat.php
 91jp3.beauty/000/flink/analytics.php
 95395c25b4.vws.vegacdn.vn/publisher/wiki/pc.min.js
 98zero.com/static/js/check.js
@@ -293,6 +295,7 @@ afloat.ie/images/banners/
 aflt.market.yandex.ru/widgets/metrika
 afrikalyrics.com/images/download-vantaart-
 afternic.com/v1/aftermarket/landers/
+aftersell.app/api/public/metrics/
 ag.unistyleinc.com/analytics
 ag.unistyleinc.com/pd.js
 agedbitch.com/gds/
@@ -355,6 +358,8 @@ allkeyshop.com/blog/wp-content/uploads/Kinguin_Fifa_AKS_bg_EN.webp
 allkeyshop.com/blog/wp-content/uploads/skins_mo2.gif
 allmusic.com/blocker_check
 allo.cdnlbox.club/stat
+alloha.yani.tv/errors
+alloha.yani.tv/events
 allrefs.net/js/cur.js
 allsex.xxx/adv/
 allsport-news.net/pr/
@@ -445,6 +450,7 @@ anhdep24.net/antiblock/antiadblockscript.js
 anilibria.top/api/v1/ads/
 animalog.biz/barra.php
 animalporn.dog/js/video_plb_link.js
+anime-go.org/theme/assets/js/presence.js
 anime-list16.site/ads/
 anime-suba.com/Anime-Suba/Admin/imgAnadvertisement/
 anime.freehentaistream.com/content/natheadcontent
@@ -576,10 +582,13 @@ api.config-security.com/event
 api.consumer.pt.mcclatchy.com/mia-mh/meter
 api.contentpass.net/analytics
 api.contentpass.net/stats
+api.cookist.it/views/
 api.corr.life/public/metrics/
 api.dable.io/widgets/
 api.data.pt.mcclatchy.com/events
+api.deepai.org/set_user_sees_ads
 api.deepai.org/thrad-ad-proxy
+api.deepai.org/thrad-placement-proxy
 api.dokusho-ojikan.jp/dokusho-server/non_login_appeal
 api.doodle.com/data-layer/track
 api.edkt.io/analytics
@@ -590,11 +599,13 @@ api.epicgames.dev/telemetry/
 api.everyeye.it/amazon/topskin/
 api.everyeye.it/endpoint/stats.php
 api.facebook.com/method/logging.clientevent
+api.fanpage.it/views/
 api.firecrown.com/v1/events
 api.frontdoor.realtor.com/prism-ingestion-api/
 api.fubo.tv/papi/v1/tracking
 api.fw.tv/embed/
 api.gamsgo2.com/data_explorer/metric
+api.geopop.it/views/
 api.github.com/_private/browser/rum?
 api.github.com/_private/browser/stats
 api.gleap.io/sessions/ping
@@ -612,6 +623,7 @@ api.invideo.io/v3/send_analytics_event
 api.k2s.cc/v1/adn/visit
 api.k2s.cc/v1/analytics/
 api.leakgallery.com/affiliate/
+api.leakgallery.com/cfg/decide?
 api.leakgallery.com/m/decide
 api.lit.link/v1/access_logs/
 api.mambasms.com/monitorEvent/
@@ -627,6 +639,7 @@ api.phoenix-widget.com/c?wid=
 api.pico.tools/metrics/
 api.picox.bendingspoons.com/v1/events
 api.plnkr.co/v2/sponsors
+api.plus.kinopoisk.ru/graphql?operationName=registerSimpleActionWithPixel
 api.poool.fr/api/v3/access/event
 api.prod.allstar.dev/methods/clip-views
 api.prod.allstar.dev/methods/track
@@ -656,6 +669,7 @@ api.target.com/rum_analytics/
 api.tatadigital.com/analytics-engine/
 api.teester.com/data/collect
 api.thefantazy.com/web-vitals
+api.thefinancialexpress.com.bd/api/ads/
 api.tickpick.com/1.0/tracking/pageLoad
 api.tin.network/banners/
 api.tinyhoneybee.com/api/getADConfig
@@ -690,6 +704,7 @@ apis.naver.com/videostat/videostat/qoe
 apis.pchome.com.tw/PFB_AD.php
 apis.usonar.jp/alog/alog.php
 apiv2-prd.anroll.net/service/p.js
+apkcube.com/loader.js
 apkmody.io/pa-ad.js
 apkpure.com/api/v1/get-withdraw-count
 apkpure.com/static-2/assets/js/prebid
@@ -803,6 +818,7 @@ asg.myvideos.club/api/spots/
 ash.automobile-catalog.com/app.js
 ashemaletube.com/api/tiles
 ashemaletube.com/ast/b/
+ashemaletube.com/ast/bbb/
 ashemaletube.com/ast/paysite
 ashemaletube.com/banner-iframe
 asia-northeast1-co-comix.cloudfunctions.net/trackView
@@ -811,6 +827,7 @@ asiandolls.co.uk/images/banners/
 asianmilfhub.com/wp-content/uploads/ad/
 asianxv.com/iiyot.png
 asistanaliz.com/api/hit/
+askai.glarity.app/img/ads/
 askanydifference.com/beardeddragon/gilamonster.js
 askanydifference.com/beardeddragon/iguana.js
 asktiava.com/promotion/
@@ -875,7 +892,7 @@ att.com/ssaf/ssafc/v1/controllerdata
 atube.xxx/static/js/abb.js
 atube.xxx/static/nblock/
 atv-ps.amazon.com/swift/page/xrayVOD?deviceID=
-audiobookbay.lu/images/trr.gif
+audiobookbay.lu/images/bz.jpg
 audiocircuit.dk/koko-analytics-collect.php
 audioknigi.club/templates/skin/aclub/js/m/bgd.js
 audiorelay.net/cf/js/plsbl.outbound-links.js
@@ -910,6 +927,9 @@ autotrader.co.za/partners/
 autotrader.com/beacon/rum?
 autotrader.com/no_cache/bi_
 autotrader.com/pixall/
+avbase.app/_astro/ExoPopunder.
+avbase.app/_astro/ad-config.
+avbase.app/api/vitals?
 aveherald.com/images/banners/
 avforme.com/templates/default/js/arf-app.js
 aviole.com/script/pustrck.js
@@ -968,6 +988,7 @@ backend.leadconnectorhq.com/attribution_service/
 backend.leadconnectorhq.com/forms/form-survey-event
 backend.leadconnectorhq.com/stats/event
 backendmarket.youdao.com/collect/
+backenmachtgluecklich.de/__bmg-edge/
 backgrounds.wetransfer.net/brand/
 badvault.com/api/ads?type=hilltop
 baenegocios.com/lib/web-push/
@@ -991,6 +1012,7 @@ bandcamp.com/api/tracker/
 bandcamp.com/stat_record?
 bandisoft.com/bandizip/ad/
 bangaloremirror.indiatimes.com/bmdge/
+bangbrosnetwork.com/_i?
 banggood.com/statistics.html
 banglachotikahinii.com/wp-json/IPE/v1/get_dsc_online
 banglanews24.com/public/uploads/ad/
@@ -1025,6 +1047,7 @@ bdsmstreak.com/ldrfront.js
 beamng.wesupply.cx/assets/detect.js
 beauties-of-ukraine.com/export.js
 beautypie.com/analytics/
+beeg.com/gtg/
 beeg.com/xmlrpc.php
 beejournal.ru/images/banners/banner_podpiska
 beerfaucet.xn--io/promo/300250-efb.gif
@@ -1082,6 +1105,8 @@ bigbuttshub.top/assets/jquery/p2adult.js
 bigdick.tube/tpnxa/
 bigholestube.com/rotator/baner.php
 bigholestube.com/rotator/banery
+bigjoy.com.tr/api/analytics/
+bigjoy.com.tr/metrics/
 bigkinds.or.kr/resources/files/popup/
 bigleaguepolitics.com/wp-content/plugins/adtoniq/
 bigrock.in/affiliate/
@@ -1113,6 +1138,7 @@ bing.com/api/shopping/v1/telemetry
 bing.com/api/v1/mediation/tracking?
 bing.com/fd/ls/
 bing.com/mouselog
+bingebang.club/b/728.html
 biobiochile.cl/assets/js/block/bbcl-annoying-block.es.js
 bioinformatics.org/images/ack_banners/
 biologynotesonline.com/wp-content/plugins/wp-adblock-detector/js/detector.js
@@ -1142,7 +1168,6 @@ bitrix.info/ba.js
 bitrix.info/bx_stat
 bittorrent.com/Advertisers/
 bitwarden.com/plsbl/
-biz-cdn.varzesh3.com/banners
 bizhankook.com/log/
 bizimxeber.az/banner
 bizimyol.info/azz_rightads.html
@@ -1184,9 +1209,11 @@ blogparts.blogmura.com/pts/pvcount.gif?chid=
 blogroll.livedoor.net/img/blank.gif?
 blogtotal.de/blogtotal_stats_
 bloknot.ru/counter.php
+bloodbornepc.wiki/_astro/AdsAdapter.
 bloomberg.com/lineup-next/api/newsletter/
 bloombergbusiness.com/horizon/track
 bloomreach.com/campaigns/banners/
+bloxd.io/social/analytics/
 blozoo.info/js/inouttool/
 blozoo.info/js/ranktool/
 blozoo.info/js/reversetool/
@@ -1217,6 +1244,7 @@ bongacash.com/tools/promo.php
 bongdaplus.vn/ads/
 bongngotv2.net/i29/i9_mb.gif
 book.naver.com/monitor/cc
+bookbear.kr/js/site_log.js
 bookforum.com/api/ads/
 booking.com/js_tracking?
 booking.com/logo?
@@ -1242,8 +1270,13 @@ boyfriend.show/widgets/Spot
 boyfriendtv.com/ads/
 boyfriendtv.com/bftv/b/
 boyfriendtv.com/bftv/bb/
+boyfriendtv.com/bftv/bbb/img/
+boyfriendtv.com/bftv/bgg/
 boyfriendtv.com/bftv/paysite/
 boyfriendtv.com/link/out/b/
+boyfriendtv.com/units/live/ppnd/
+boyfriendtv.com/zv3/b/
+boyfriendtv3.com/zv3/
 boyner.com.tr/1eus/
 boyplus.net/589n/
 boysfood.com/d5.html
@@ -1271,6 +1304,7 @@ braziljournal.com/wp-content/themes/project_theme/template/mailchimp-post.php
 brazz-girls.com/chaturbate/
 brazz-girls.com/scripts/chatur.js
 brazzers.com/ads/
+brazzersnetwork.com/_ats/eta/events
 breakdownexpress.com/js/ads
 breitbart.com/t/assets/js/prebid
 bridge-ashiato.appspot.com/beacon/
@@ -1323,6 +1357,8 @@ buondua.com/templatesygfo76jp36enw15_/
 burdaffi.burdamedia.pl/script/init.js
 bursadabugun.com/haber/imp-
 burst-statistics.com/wp-content/uploads/burst/js/burst.min.js
+bus.tickets.ua/c7e5/
+busbud.com/metrics/
 business24.ro/index.php?module=getActiveBlockerContent.ajxinternal&
 business24.ro/index.php?module=staticBanners.ajxinternal&zones
 businessinsider.com/ajax/newsletter-dynamic
@@ -1338,6 +1374,7 @@ buyon.it/assets/js/sailcheck.
 buzzzoo.net/widget/js/jquery.buzzzslotwidget.js
 bwapi.irunfar.com/event/
 bwapi.irunfar.com/log/
+by0e87-resources.by/analytics/
 byjus.com/byjusweb/js/tracking-2.min.js
 bypass.link/nab.js
 bysefujedu.com/fingerprint-sw.js
@@ -1394,6 +1431,7 @@ camcaps.ac/33a9020b46.php
 camcaps.io/024569284e.php
 camcaps.to/400514f2db.php
 camhub.cc/static/js/bgscript.js
+camp.fastcompany.com/ash.js
 campaign-list.com/subscribe/
 campaign-service.datacamp.com/api/v1/banner
 campaignsb.i-in.co.il/banners/
@@ -1417,6 +1455,7 @@ capi.connatix.com/tr/
 capi.elements.video/tr/
 capital.com.tr/bundles/onesignal
 capitalbrief.com/ad/
+capitanstrims.st/assets/js/nx.js?v=
 caranddriver.com/inventory/
 caras.uol.com.br/increase_counters.js
 cards.thriftytraveler.com/widget/
@@ -1435,9 +1474,9 @@ cartoonporno.xxx/static/js/lib/counters/
 cartseekite.com/cartxtrack
 cas-live.das-onlinespiel.de/gateway?
 cashbackholic.com/images/citidoublecash728.jpg
-cast-imp.jtbc.co.kr/trac?event=
 cast.imp.joins.com/persona.js
 catawiki.com/ab/s.js
+catch.dmm.co.jp/newrelic.js
 catch.tube/images/pro/converter/converter.png
 catchvideo.net/static/android-banner-full-
 catve.com/portal/img/parceiros/
@@ -1598,6 +1637,7 @@ cdn.jsdelivr.net/gh/vli-platform/adb-analytics@a6f3a45/v1.0.min.js
 cdn.jsdelivr.net/gh/willthequeencome/adcsh/june.js
 cdn.jsdelivr.net/gh/zahidsattarahmed/storeview/newtrackingscript.min.js
 cdn.jsdelivr.net/npm/@adshield/
+cdn.jsdelivr.net/npm/@datacite/datacite-tracker
 cdn.jsdelivr.net/npm/@snowplow/
 cdn.jsdelivr.net/npm/@thumbmarkjs/thumbmarkjs/dist/thumbmark.
 cdn.jsdelivr.net/npm/ima-ad-player
@@ -1605,6 +1645,7 @@ cdn.jsdelivr.net/npm/rrweb@latest/dist/rrweb.
 cdn.jsdelivr.net/npm/statsig-js
 cdn.jsdelivr.net/npm/yandex-metrica-watch/tag.js
 cdn.jsdelivr.net/npm/yandex-metrica-watch/watch.js
+cdn.lbs.pw/rek/
 cdn.lentainform.com/js/push/subscribe.js
 cdn.liga.net/assets/js/campaign.js
 cdn.liga.net/assets/js/remplib.js
@@ -1620,6 +1661,7 @@ cdn.melhorplano.net/scripts/tracker/
 cdn.melhorplano.net/scripts/tracker/mpt.min.js
 cdn.mrkhub.com/sks/js/sks_track.js
 cdn.myhentaicomics.com/assets/Frames/banner
+cdn.myhentaicomics.com/rev/frames/
 cdn.netcatx.com/adxchange
 cdn.netcatx.com/bid
 cdn.nwl1.megaknihy.cz/tr.js
@@ -1654,6 +1696,8 @@ cdn.rekkerd.org/img/a/rkkrdprm/
 cdn.reverso.net/ramjs/
 cdn.reverso.net/rumjs/
 cdn.romanews.com.br/upload/dn_banner/
+cdn.saracoglumedya.com/private/panel/api/collect.php
+cdn.saracoglumedya.com/private/panel/api/olcum.php
 cdn.searchiq.co/app/search/presearch/meta/advertiser_click_template.json
 cdn.segmage.com/segmage.min.js
 cdn.segment.com/analytics.js
@@ -1685,6 +1729,7 @@ cdn.thenewsbox.net/m/impression
 cdn.threadloom.com/ga/
 cdn.thri.xxx/web/uploads/b_images/
 cdn.tickaroo.com/api/collect/
+cdn.tmtarget.com/tracking/
 cdn.tokyo-city.ru/js/metrica.js
 cdn.toontrack.com/wp-content/plugins/tt-popup/
 cdn.trackcollect.com/metrics/
@@ -1693,6 +1738,7 @@ cdn.usconcealedcarry.com/reciprocity/payload-default-banners/
 cdn.usefulcontentsites.com/js/push/subscribe.js
 cdn.ustatik.com/vendor/metrica/watch.js
 cdn.vaughnsoft.net/abvs/
+cdn.vector.co/pixel.js
 cdn.viously.com/js/sdk/boot.js
 cdn.vrsumo.com/js/moartraffic.js
 cdn.wendycode.com/blogger/antiAdbDefer.js
@@ -1710,6 +1756,8 @@ cdn29.hu/apix_collect/ads
 cdn3.net/pixe/
 cdn3x.com/xxxdan/js/xxxdan.vast.
 cdn4.life/media/
+cdn77.boyfriend.tv/bftv/xyz/
+cdn77.boyfriendtv.com/bftv/xyz/
 cdnaz.win/pop-ad.js
 cdne.stripchat.com/cdn/banners/
 cdnen.rt.com/static/js/libs/counters.js
@@ -1751,13 +1799,12 @@ chan.sankakucomplex.com/p/pre.js
 change.org/api-proxy/-/et?
 channel-receive.meetbot.biz/sp/callback/user/behavior/data
 channelexco.com/ppx/
-channelmyanmar.org/wp-content/themes/grifus/js/adbdetect.packed.js
 chasingcars.com.au/ads/
 chat-lab.tokyo/adCode.js
+chat.bot.check24.de/faro/collect
 chat.deepseek.com/api/v0/events
 chata.quickcep.com/im/behavior/visitor/update
 chata.quickcep.com/video/app/video/page
-chatgpt.com/backend-api/beacons/
 chatgpt.com/backend-api/sentinel/ping
 chatgpt.com/ces/statsc/
 chatgpt.com/ces/v1/i
@@ -1770,6 +1817,7 @@ chaturbate.com/in/
 cheaptickets.com/cl/2x2.gif?
 cheatcc.com/ad-backgrounds/
 cheater.ninja/assets/nab.js
+check24.de/files/give_img.php
 checkmal.com/_res/js/Beusable.js
 checkmal.com/_res/js/Naver.PremiumLog.js
 cheerpantyhose.com/cds/
@@ -1806,6 +1854,7 @@ cinemove.cc/api/ad-pop
 cinemove.cc/api/ads-config
 cinemove.cc/cm-a/q8m2vk.js
 cinesrc.st/burger.js
+cinevid.st/tracker.js
 cio.economictimes.indiatimes.com/ajax_files/etb2b_ajax_trackers.php
 circleofcricket.com/assets/adv/
 cisco.com/c/dam/cdc/t/
@@ -1871,11 +1920,13 @@ cloudfront.net/js/script_tag/new/sca_affiliate_
 cloudfront.net/public/ct?cpguid=&
 cloudfront.net/public/external/v2/htmlxf.
 cloudfront.net/sso.js
+cloudfunctions.net/goose-track-pageview-prd
 cloudnet.hentai-moon.com/candyai/
 cloudorchestranova.com/f59d610a61063c7ef3ccdc1fd40d2ae6.js
 cloudrls.com/asset/barr.js
 cloudservice24.kingsoft-office-service.com/cards
 clubjt.jp/js/ga_event.js
+cm-dynamic.billiger.de/delivery/info/?id=
 cm-oss.hisavana.com/moviebox/mb_hssdk.js
 cm.ksmobile.com/api/GetCloudMsgAdv
 cmap.alibaba.com/landing_ae.gif
@@ -1885,6 +1936,7 @@ cmix.org/teasers/
 cmovieshd.net/ajax/delivery/www/zone/ads_credit.php
 cmp.focus.de/wrapper/metrics
 cmp.quantcast.com/?log=
+cms.games.gg/api/advertisements
 cms.static.btv.bg/microsites/btvnovinite/js/ga360.js
 cms.thewire.in/special/thewire-ads/
 cn.ntdtv.com/assets/themes/ntd/js/article_ads.js
@@ -1976,8 +2028,6 @@ consent.trustarc.com/log?
 consoletarget.com/js/pp.js
 construction21.org/ga.js
 content-cdn.y2mate.com/themes/js/pa.js
-content.foxsports.com.au/fs/match-centre/promotions/cricket/desktop.gif
-content.foxsports.com.au/fs/match-centre/promotions/cricket/mobile.gif
 content.gallup.com/ux/gts/gTrackingSetup.js
 content.garena.com/shopee/track_config/
 content.kaspersky-labs.com/public/analytics-scripts/analytical_functions.js
@@ -2076,7 +2126,6 @@ crrepo.com/ban
 crunchyroll.com/awidget/
 crunchyroll.com/tracker
 crunchyroll.com/versioned_assets/js/tracking
-cryptofans.news/frame/OfferPack?
 cryptomininggame.com/uploads/partner/images/
 cryptowin.io/aads-
 csp.godaddy.com/eventbus
@@ -2129,6 +2178,7 @@ d1z8dffpbvf0ns.cloudfront.net/app.min.js
 d2-apps.net/js/tr.js
 d21gpk1vhmjuf5.cloudfront.net/unbxdAnalytics.js
 d24rtvkqjwgutp.cloudfront.net/srv/advisibility_trendsales.js
+d278b99mxfjjr4.cloudfront.net/wp-content/themes/town-square/assets/js/takeover-ads.js
 d27s92d8z1yatv.cloudfront.net/js/jquery.jw.analitycs.js
 d2c7xlmseob604.cloudfront.net/tracker.min.js
 d2cmvbq7sxx33j.cloudfront.net/email/
@@ -2178,6 +2228,7 @@ darkmahou.io/wp-content/plugins/darkmahou-anti-adblock/
 darknessporn.com/prrls/
 darkreader.org/elements/backers-header.js
 darkreader.org/elements/backers-side.js
+das-cdn.idealo.com/pixel/
 dashboard.iproyal.com/img/b/
 dashichang.work/Statistics/statistics.
 dashinmazemlak.az/images/banner
@@ -2186,6 +2237,7 @@ dastelefonbuch.de/banner
 data-platform.squarecloudservices.com/v1/batch
 data.biliintl.com/log
 data.clickocean.io/actions/
+data.dailyhunt.in/topics/analytics-events
 data.deep-content.io/js/tracker.php
 data.gov.in/ogdp-stats-
 data.html5games.com/event/ad
@@ -2224,10 +2276,12 @@ daxab.com/logger
 day.az/ads/
 dba.dk/ajax/tracking
 dbastatic.dk/Content_uex/scripts/tracking
+dbnaked.com/api/limited-time-offers/
 dbnaked.com/ban
 dbrand.com/cvg/log?
 dbrand.com/cvg/static/pixels/
 dbrand.com/cvg/track?
+dbsullca.com/storage/promo-modal/
 dce-frontoffice.imggaming.com/api/v2/event/
 dcf.espn.com/privacy/
 dci.com.br/Banners
@@ -2248,7 +2302,6 @@ dec.sitefinity.com/collect/
 decathlon.de/content/js/tc_analytics.js
 deepdotweb.com/wp-content/uploads/2016/11/BANNERDEF.jpg
 deepfakeporn.net/contents/rest/player/deepswap_japanese
-deeplol.gg/images/ad/
 deepsystems.com/wp-content/plugins/integrate-posthog-web-analytics/
 deepxtube.com/zips/
 defenceweb.co.za/wp-content/uploads/pum/pum-site-scripts.js
@@ -2304,6 +2357,7 @@ dfu7.com/JiaYou/sogou
 dg.incomaker.com/tracking/
 dhc.co.jp/com/cookie.jsp
 dhgate.com/yjb6/
+diablochairs.com/datalayer/index/events?
 dianomi.com/brochures.epl?
 dianomi.com/click.epl
 diariodoiguacu.com.br/static/img/anuncios/
@@ -2370,6 +2424,7 @@ djuf7jb483wz1.cloudfront.net/p/l.jpg
 dl.4kdownload.com/app/advertisement/
 dlapk4all.com/img/1xbet.gif
 dlcdnimgs.asus.com/vendor/promotion-banner/js/promotionbanner.min.js
+dlink10.com/apop.php
 dlive.sx/rs4k-adbanner.html
 dltv.org/uploads/banners/
 dmcdn.net/behavior/
@@ -2502,6 +2557,7 @@ e.meloming.com/static/web-vitals.js
 e.pcloud.com/trackopen
 e00-elmundo.uecdn.es/js/pbmu.js
 e1.ru/api/metrics/
+e5450.com/wp-content/plugins/wp-popups-lite/
 ea-tube.com/i2/
 eadaily.com/tools/calc_news_stat.php
 eadt.co.uk/resources/responsive-static/vendor/
@@ -2539,6 +2595,7 @@ ebuddy.com/web_banners/
 ec-apis.newegg.com/amber3/tracking
 eccie.net/provider_ads/
 echopolski.pl/wp-content/cache/min/1/cr_leadstar.js
+ecloud.my.id/assets/js/ecloud-adblock-detection.js
 ecoimages.xyz/furs/mastiff.js
 ecoimages.xyz/furs/mortgage.php
 ecomdymedia.com/pre-load.js
@@ -2584,7 +2641,11 @@ elcorreo.com/acceso.php?
 eldorado.gg/white-house/white_house_script_data_
 eleconomista.com.mx/system/modules/com.tfsla.diario.eleconomista/resources/scripts/PushFirebase.js
 electric-house.ru/yved/script.js
+electricbikes.com/api/ad-banners
+electricbikes.com/api/ad-impressions
+electricbikes.com/api/ad-stats
 electronlibre.info/mdx/images/bg_vivendi_hab.jpg
+electroverse.com/view/insights/script.js
 elektroda.pl/js/first.js
 elektroda.pl/js/modal.js
 elektroda.pl/js/welcome.js
@@ -2652,6 +2713,7 @@ enuri.com/view/Loginsert_
 eontent.streamplay.to/apv.hh?
 eowf.alc.co.jp/content/js/popup_control.js
 epicgfs.com/pocoloco_epic.js
+epiotrkow.pl/build/theme/epiotrkow/js/push-prompt.js
 episerver.net/ia.gif?r=
 eporner.com/beacon.php
 eporner.com/cppb/
@@ -2759,6 +2821,7 @@ ext-api.perfluence.net/pixel?
 ext.chtbl.com/trackable.js
 ext.clickstream.sberbank.ru/metrics/
 extensoft.com/artisteer/banners/
+external.citynews.it/~shared/do/api/plausible/
 extmaps-api.yandex.net/promo/api/
 extmatrix.com/ad/
 extra.cz/counter.php?id=
@@ -2777,6 +2840,7 @@ eztv.ag/images/pcprotect/
 f-sal.com/wp-content/uploads/2025/03/SAL%E5%BF%9C%E6%8F%B4%E3%83%95%E3%82%9A%E3%83%A9%E3%83%B3%E3%83%8F%E3%82%99%E3%83%8A%E3%83%BC.png
 f.vimeocdn.com/js_opt/modules/utils/vuid.min.js
 f362.nola.com/script.js
+facebook.com/adnw_logging
 facebook.com/async/wbloks/log/
 facebook.com/audiencenetwork/web/?
 facebook.com/email_open_log_
@@ -2833,6 +2897,7 @@ farsroid.com/wp-content/uploads/farsroid-ads-
 fas.li/js/p.js
 faselhd.center/v.mp4
 faselhd.live/sw.js
+fashionista.com/.api/admiral
 fast.a.klaviyo.com/media/js/analytics/klaviyo_analytics.js
 fastcdn.co/js/sptw.
 fastcmp.com/1px.png?origin=
@@ -2844,6 +2909,7 @@ fastmail.com/api/event/
 fastpic.ru/chrome.php
 fastporndelivery.hqporner.com/HQpornerJSP.js
 faz.net/api/collect
+faz.net/api/fpid/
 faz.net/l.gif?
 faz.net/placingservice/count
 faz.net/pr/me/
@@ -2865,6 +2931,7 @@ feeds.ibt.com/track.gif
 fembed.net/asset/angular.min.js?t=
 fenerbahce.org/cmsapi/webanalytics/
 fenews.co.uk/modules/mod_ijoomla_adagency_zone/tmpl/checkBlocker.js
+fenixplay.xyz/api/stats/
 fennyboy.com/js/dabt.js
 fennyboy.com/negco-
 ferienwohnungen.de/api/pxl
@@ -2946,6 +3013,7 @@ flashondemand.top-ix.org/video-omg/vvvvid
 flaticon.com/_ga?
 fleshlight.com/images/banners/
 flexclip.com/templates/fujie/js/analytics.js
+flightview.com/shield.js
 flipboard.com/api/v2/reporting/datadog
 flixbaba.net/utilsminhill.js
 flixcloud.cc/swetrix.js
@@ -3012,6 +3080,7 @@ forums.hardwarezone.com.sg/js/hwz/neuron.js
 forums.mmorpg.com//js/count.js
 forums.mmorpg.com/applications/vanilla/js/tagging.js
 forums.mmorpg.com/settings/analyticstick.json
+forward.ekitan.com/tags
 fotka.com/ajax_action/adblock_stat
 fotka.com/out/counters.php
 fotoable.com/Advertise/
@@ -3022,6 +3091,7 @@ fotor.com/photo-editor-app/assets/img/160x600
 four.pichive.online/analytics.php?
 foxbooru.com/js/bab.min.js
 foxhq.com/cyltuy.gif
+fp.yangcong345.com/fe-monitor-
 fpcplugs.com/do.cgi?widget=
 francais.rt.com/nbc-stats/
 france24.com/bon.jour?
@@ -3097,6 +3167,7 @@ fucsia.co/pf/resources/js/arcads.js
 fuelfinder.dk/js/prettyprint-message-min.js
 fujossy.jp//assets/registerServiceWorker-
 full-count.jp/ssc.min.js
+full-porn.com/assets/js/page-links/9.js
 fullstory.com/s/fs.js
 fulltrannytube.com/analytics.js
 fulltrannytube.com/stats.gif
@@ -3218,6 +3289,7 @@ gayporntube.com/spots.php?
 gaypornwave.com/baclo.php
 gaypornwave.com/wp-content/plugins/simple-miner-tweaks
 gays-cruising.com/nb/
+gays-cruising.es/recursos/
 gaystream.pw/juicy.js
 gaystream.pw/pemsrv.js
 gaystream.pw/pushtop.js
@@ -3317,6 +3389,7 @@ glassdoor.com/garnish/static/js/gd-user-hardsell-overlay.bundle.js
 glassesusa.com/bff/dynamicYield/pageview
 glav.su/js/libs/abd/abd.js
 glavbukh.ru/js/popupManager.js
+gleams.dev/api/customers/usage-beacon
 global.canon/00cmn/js/en/analytics.js
 global.cmcs.service.amazonsilk.com/metrics
 global.honda/jp/common/beacon/web_beacon.js
@@ -3434,12 +3507,15 @@ gray-wbay-prod.cdn.arcpublishing.com/pf/resources/js/ads/arcads.js
 greatandhra.com/images/landing/
 greatandhra.com/wp-content/plugins/sortd-homepage-promo/
 greg.app/web/analytics/
+gridinsoft.com/assets/js/report-ad-frequency.js
+gridinsoft.com/assets/js/report-ads.js
 groceries.morrisons.com/events/
 grok.com/_data/v1/events
 grok.com/api/log_metric
 grok.com/api/statsig/
 ground.news/api/posthog/
 ground.news/monitoring
+groupdiy.com/js/forum_systems/register_prompt/prompt.js
 groupon.com/javascripts/common/affiliate_widget/
 groupondata.com/trest
 grow.gab.com/galahad/
@@ -3483,6 +3559,7 @@ habd.as/js/modules/toxic-swamp/webminer.min.js
 haber365.com/hit?i=
 haber7.com/ad-ipmression-pixel/
 haber7.com/content/hit/
+haberturk.com/cdn/player/released/plugins/analytics.min.js
 hackedonlinegames.com/uploads/gasblock
 haes.tech/cdn-cgi/trace
 haes.tech/js/script-
@@ -3588,6 +3665,7 @@ hentai.name/js/track.js
 hentai.video/video.jpg
 hentai2read.com/ark/arkAPI.php
 hentai2read.com/arkNVB/arkAPI.php
+hentai2read.com/x/l?v=
 hentai2w.com/ark2023/
 hentai2w.com/templates/default/js/ab.functions.js
 hentai2w.com/templates/default/js/arf-app-
@@ -3597,6 +3675,7 @@ hentaiasmr.moe/b4b8.js
 hentaiboner.com/wp-content/uploads/2022/07/hentai-boner-gif.gif
 hentaibooty.com/uploads/banners/
 hentaicb.help/wp-content/plugins/affiliate-links/
+hentaicdn.com/cdn/beta/ourdream-socialbar.js
 hentaicdn.com/cdn/v2.assets/js/exc
 hentaicloud.com/cornergirls.js
 hentaicloud.com/templates/frontend/dark-blue/js/backdrop.js
@@ -3632,6 +3711,7 @@ hentaivideos.net/imp/
 hentaiworld.tv/banners-script.js
 hentaiworld.tv/footer-banners.html
 hentaiworldtv.b-cdn.net/wp-content/uploads/2023/11/ark1.avif
+hepsiburada.com/metrics/
 hepsiburada.com/webcontent/
 heraldnet.com/wp-content/plugins/incognito_dectector/js/incognito-detector.js
 herexxxtube.com/tmp/
@@ -3644,6 +3724,7 @@ heumm.com/backpg/add_visit_log.cm
 heumm.com/js/advanced_trace.js
 heumm.com/js/fb_pixel.js
 heumm.com/js/site_log.js
+hewdasgas.com/assets/js/sfaub.js
 hexa.su/script.js
 hexun.com/js/count.
 hexun.com/track/
@@ -3667,6 +3748,8 @@ hindishouter.com/wp-content/uploads/2022/01/download.jpg
 hindustantimes.com/cdp/user/ht
 hindustantimes.com/cdp/user/lm
 hindustantimes.com/res/js-ns/ht-notification-script.js
+hinoki.security/analytics/
+hinoki.security/ingest/
 hispajav.com/samoari/hta-300x250
 histais.com/js/15_as.js
 history.com/editorial/vendor/adobe/
@@ -3675,6 +3758,7 @@ hitfm.ru/uploads/vk-pixel.js
 hitleap.com/assets/banner
 hitomi.la/ebJqXsy/
 hits.tv8.com.tr/save_video_event
+hivex.stream/scripts/profit.js
 hiy.vidzi.tv/socket.io
 hizliresimyukle.com/images/2018/02/13/banner-1.jpg
 hktvmall.com/_ui/desktop/common/js/uiAnalytics/
@@ -3724,6 +3808,7 @@ hornysimp.com/style-core.js
 horriblesubs.info/images/b/
 hostave3.net/hvw/banners/
 hosteagle.club/t.js
+hosthentai.xyz/todo/ad/
 hostmath.com/Js/PromptShowAD.js
 hostsearch.com/creative/
 hot-sex-tube.com/sp.js
@@ -3771,6 +3856,7 @@ hqtube.xxx/tmp/
 hrkgame.com/allstaticfiles/js/cookie.min.js
 hrs.de/bi/null.gif?
 hrw.org/libraries/custom/simpleanalytics.js
+hsmoa.com/media/buzzni_rt.min.js
 http-inputs-itv.splunkcloud.com/services/collector
 httpslink.com/EdgeOfTheFire
 httpstatus.io/analytics/api/send
@@ -3831,7 +3917,9 @@ icecat.biz/stats/scripts/live-stats.js
 iceinspace.com.au/iisads/
 icelz.to/lib.js
 iceporn.com/player_right_ntv_
+iceporn.net/ajax/log/
 iceppsn.com/templates/base_master/js/jquery.shows.min.js
+iceppsn.com/templates/frontend/iceporn/js/adx_flash.js
 icmal.az/theme/frontend/icmal/style/default/banner/
 icon.zol-img.com.cn/public/bdshare/static/api/js/trans/logger.js
 iconfinder.com/static/js/istock.js
@@ -4084,6 +4172,7 @@ instant-gaming.com/api/banner/partner/loader.js
 instant-gaming.com/images/marketing/banners/
 instapeep.com/static/ads.js
 instastory.net/header/detect.js
+insurance.cekresi.me/assets/compat.js
 interactions.one.store/v1/analytics/
 intercom.io/messenger/web/page_view_events
 interest.co.nz/core/modules/statistics/statistics.php
@@ -4214,6 +4303,7 @@ jav4tv.com/player/analytics
 javbabe.net/x1x/
 javbi.com/assets/js/text.js
 javbobo.com/little-hall-f39d/
+javct.net/jav-popup.
 javdock.com/wp-content/themes/kingtube/assets/js/fund.js
 javedit.com/e/public/ViewClick/
 javenglish.cc/terra.js
@@ -4236,6 +4326,7 @@ javideo.net/js/popup.js
 javlibrary.com/js/bnr_
 javmost.com/src/jpm.js
 javopen.co/wp-content/uploads/2020/05/brave.png
+javovo.net/ad-to-go/
 javplaya.com/js/jquery/1.4.1/jquery-1.4.2.1.min.js
 javpornclub.com/images/banners/takefile72890.gif
 javrave.club/ads/
@@ -4274,6 +4365,7 @@ jobsora.com/img/banner/
 jobtarget.com/distrib_pages/
 jobzhub.store/nt.js
 joggo.run/api/events
+join.project1service.com/client-logs
 join.protonvpn.com/api/data/v1/metrics
 jolygram.com/js/ba.js
 jooble.org/spa-metrics
@@ -4296,6 +4388,7 @@ js.iplsc.com/inpl.log/
 js.iplsc.com/inpl.webpush/
 js.nahnoji.cz/miner_proxy
 js.qualified.com/packs/js/analytics-
+js.sapo.pt/Projects/CPU/
 js.sapo.pt/Projects/CPU/latest/lazypub.min.js
 js.selfimg.com.cn/cna/analytics.js
 js.selfimg.com.cn/cna/tracking.min.js
@@ -4312,6 +4405,7 @@ jscrambler.com/api/statistics
 jscrambler.com/bc.js
 jsdelivr.net/gh/InteractiveAdvertisingBureau/
 jsdelivr.net/gh/RockBlogger/Anti-AdBlocker@main/
+jsdelivr.net/gh/prebid/
 jsdelivr.net/gh/qxomer/reklam@master/reklam.js
 jsdelivr.net/npm/ad-compass@latest/dist/ad-compass.umd.js
 jsdelivr.net/npm/as-essential
@@ -4335,6 +4429,7 @@ justthegays.com/api/spots/
 justthegays.com/api/users/
 justthegays.com/summer-cloud-d5d4/
 justthegays.com/wp-content/plugins/videopack-ads
+justthegays.tv/ac.js
 justusboys.com/advertising/
 jvspin91603.top/bundle/app/Default/Desktop/pushfree_integrate.
 jvzoo.com/assets/widget/
@@ -4359,6 +4454,8 @@ karelcapek.co.jp/Scripts/tracker.js
 karsolay.com/js/fcm-web-push.js
 karte.io/event
 karte.io/mirror-record/record?
+kasemato.net/wp-content/themes/kasemato/assets/access-analytics.js
+kasemato.net/wp-content/themes/kasemato/assets/frame-stats.js
 kaskus.co.id/adv/
 kaspianchoob.com/jquerys.js
 kataloq.gomap.az/api/banner/
@@ -4419,6 +4516,7 @@ kissasians.org/banners/
 kisscartoon.sh/api/pop.php
 kissmanga.org/rmad.php
 kitapyurdu.com/catalog/view/javascript/firebase/fcm.js
+kitco.com/api/cms-proxy?
 kitco.com/jscripts/popunders/
 kitz.co.uk/files/jump2/
 kiwisizing.com/api/log
@@ -4426,6 +4524,7 @@ kkday.com/api/_nuxt/recommend/user-action-record
 klad.klerk.ru/a/click?page-url=
 klad.klerk.ru/a/view?page-url=
 kleenscan.com/storage/images/banners/
+klix.ba/build/assets/push-notifications-
 klops.ru/ahoy/
 kma.go.kr/kma/resources/js/UserScriptConf.js
 kmalgo.com/ads/
@@ -4433,6 +4532,7 @@ kmib.co.kr/NetInsight/trace/track
 knockaround.com/cdn/s/trekkie.storefront.
 knotch-cdn.com/ktag/
 knowunity.com/ads/
+knshow.com/ab?
 kobe-np.co.jp/api/audience-data
 kocaeligazetesi.com.tr/stats/
 kodik.cc/stats
@@ -4461,6 +4561,8 @@ kraken.com/analytics
 kraken.com/js/sift.min.js
 krakenfiles.com/assets/js/adb.js
 krakenfiles.com/assets/js/adpp.js
+krepsinis.net/catheter/detector.js
+krepsinis.net/gtgmetrics/
 kreskowki.tv/assetcdn/get.php?
 kreskowki.tv/assetcdn/top.js
 kriminalukraine.com.ua/sites/default/files/please.jpg
@@ -4471,6 +4573,7 @@ krx18.com/ads/banra.html
 kshow123.net/theme/js/test_2.js
 kshow123.net/vast.js
 kts-tv.co.jp/common/js/analytics.js
+kucoin.com/_api/polar/frontend/web_events/
 kudanetwork.com/ser.php?t=AADIV
 kuikr.com/public/mon/qap/
 kuikr.com/public/mon/qapqdfp/
@@ -4540,6 +4643,7 @@ ledevoir.com/js/pianoAnalyticsTags.js
 ledgerwallet.com/affiliate/
 leeapk.com/wp-content/plugins/leeapk-adblock-detector/
 leechpremium.link/iframe.php
+leetcode.com/api/banner/qd-submission-banner/
 leftnewsex.com/fb/fb_hilltopads.php
 legendei.net/traduzidocodenew.min.js
 lego.com/api/dl-event-ingest
@@ -4551,6 +4655,7 @@ leolist.cc/static/min/js/modules/bam-impressions-
 lesbian8.com/frd5/
 lesbian8.com/frd5/s/s/sum.php
 lesbianstate.com/ai/
+leserservice.saarbruecker-zeitung.de/public/widget/newsletter.js
 lesmeilleurs-jeux.net/images/ban/
 lespagesjaunesafrique.com/bandeaux/
 lespresso.it/js/gtm-helper.js
@@ -4580,6 +4685,7 @@ libs.platform.californiatimes.com/meteringjs/
 libs.platform.californiatimes.com/newsletter-campaign-manager/latest.js
 licensing.bitmovin.com/impression
 liczniki.org/hit.php
+liderlamp.pl/mx7v2/
 lidl.media01.eu/tm_js.aspx?trackid=
 lieliskadavana.lv/gtm/
 lifehack.org/Tm73FWA1STxF.js
@@ -4634,13 +4740,13 @@ litecoin-faucet.com/assets/img/static/
 litter-robot.com/tag/events/
 litv.tv/api/generate-device-id
 live-sports-stream.net/media-resources/other/scripts/tsc-widget-v1.min.js
+live-xo.lovable.app/~api/analytics
 live.dealer-asset.co/globalscripts/analytics.min.js
 live.mrf.io/statics/marfeel/gardac-sync.js
 live.visually-io.com/api/allocator/
 live.visually-io.com/api/s?token=
+liveball.sx/public/js/custom_clickunder.js
 livedoor.jp/js/c2.js
-livefyre.com/libs/tracker/
-livefyre.com/tracking/
 livehdcams.com/api/metrics
 livehelpnow.net/api/visitor/init
 livelyroot.com/apps/ba-loy/app_metrics
@@ -4672,6 +4778,7 @@ log.player.cntv.cn/stat.html?
 logbase.io/metrics
 login.di.se/assets/adblk.js
 login.yahoo.com/config/loga?pad=
+loki-ingest.fox.com/loki/api/v1/push
 lolhentai.net/cornergirls.js
 lolhentai.net/tceb29242cf7.js
 lolithon.nl/affiliates/
@@ -4708,6 +4815,7 @@ luscious.net/lamia
 luscious.net/static/tools.js
 lustfulmatures.com/sod/
 lustypuppy.com/includes/popunder.js
+luxuretv.com/includes/pop-mobile/
 lvz.de/viewlog_receiver.php?
 lxax.com/_ad
 lycos.com/catman/
@@ -4788,6 +4896,7 @@ magokoro-bento.com/wp/wp-content/themes/magokoro/js/blog-single.js
 magz4men.com/bnrs/bp/banner.jpg
 maharashtratimes.indiatimes.com/mtpic/
 mail.aol.com/d/gemini_api/?adCount=
+mail.aol.com/f/gam/
 mail.bg/images/brandings/
 mail.google.com/mail/ads
 mail.kz/assets/frontend/img/counter.png
@@ -4808,6 +4917,7 @@ majorgeeks.com/images/mg/ads/
 makeship.com/ingest/static/recorder-v2.js
 malayalam.samayam.com/msaig/
 malayalam.samayam.com/msigm/
+mall.hanssem.com/resources/js/log/
 mall.tv/bundles/analytics?
 mallorca.com/user/data/advertisements/
 mallorcamagazin.com/sfCounter
@@ -4838,6 +4948,7 @@ mangapedia.com/js/abb.
 mangaplus.shueisha.tv/page/upload/banner/
 mangarawad.biz/public/assets/js/a.js
 mangas.in/pub/hub/ads.html
+mangatek.com/_astro/AdblockDetector.
 mangatensei.com/propbig.php
 mangatensei.com/propbot.php
 mangatensei.com/runative.php
@@ -4887,8 +4998,10 @@ massivecams.com/api/statsd
 massivecams.com/api/v1/activity
 masternodes.online/baseimages/
 masutabe.info/js/access.js
+matcopy.hu/wp-content/plugins/elementor/assets/lib/dialog/
 matelso.de/webtracking/
 matome.xvps.jp/beacon
+matomo.cloud/apmginternational.matomo.cloud/
 matterport.com/nextjs-assets/scripts/aapl-campaign-tracking.js
 matterport.com/nextjs-assets/scripts/migrate-utm.js
 matterport.com/nextjs-assets/scripts/segment.js
@@ -4901,6 +5014,7 @@ maturesimages.com/erd/
 matureworld.ws/images/banners/
 maukerja.my/server-api/impression-api
 maukerja.my/v3mkapi/track/
+mautic.apmg-international.com/mtc.js
 mavplay.xyz/asset/jquery/slim.min.js
 maxcheaters.com/applications/easypopup/interface/popup200.js
 maxcheaters.com/uploads/monthly_2019_01/ezgif-5-a8ea8efcb8c0.jpg.fd373ccbe260d53b1d2dad88d4755f62.jpg
@@ -4924,6 +5038,7 @@ meawfy.com/static/images/others/d/900x250_1.gif
 meawfy.com/static/images/others/d/logo_en_4-en.gif
 medex.com.bd/img/_affiliates/
 media-analytic.com/gtag.js
+media-analytic.com/media.js
 media-elmtree.com/pu_script.js
 media-imdb.com/twilight/?
 media-platform.com/common/js/lib/cxense/
@@ -4998,6 +5113,7 @@ meinauto.de/js/vendor/criteo/criteo_ld.js
 melonstube.com/js/analytics
 memesng.com/ads
 memonotepad.com/js/modules/google-analytics-bundle.js
+memorial.com.tr/cxgt/
 mensjournal.com/.api/admiral
 meong.club/go/goblok.
 mercadojobs.com/GpoJoboAC/getAjaxA
@@ -5036,6 +5152,7 @@ microsoft.com/etc.clientlibs/microsoft/clientlibs/exp-analytics/
 microsoft.com/library/svy/broker.js
 middleware.marktjagd.de/proxy/trackings
 mifirm.net/js/script.js
+migros.com.tr/analytics/
 milanos.pl/assetcdn/img.php
 milanworld.net/js/siropu/
 milf-porn.xxx/ab/
@@ -5048,9 +5165,11 @@ milfzr.com/sw.js
 militaire.gr/banners
 milkmanbook.com/dat/promo/
 milligazete.com.tr/stats
+milx.app/build/assets/ModalFormSubscribe-
 mimg.sportsworldi.com/Lib/google_analytics.js
 minhpc.com/web/main.js
 mining.com/wp-json/mdc/ad-markup
+miniwebtool.com/js/mwt-analytics.
 minorasu.basf.co.jp/shared/scripts/microConversion.js
 minorasu.basf.co.jp/shared/scripts/questionnaire.js
 minorasu.basf.co.jp/shared/scripts/vendor/google-analysis/
@@ -5072,6 +5191,7 @@ mixpanel.com/track
 mizuhobank.co.jp/bk-common/pc/js/rt_track_event.js
 mizuhobank.co.jp/common/js/rt_track.js
 mjedge.net/js/customscript.js
+mjedge.net/nb/service-handler.js
 mk-log.makeshop.co.kr/analytics/events
 mk-log.makeshop.co.kr/static/js/analytics.min.js
 ml314.com/csync.ashx
@@ -5128,7 +5248,6 @@ morritastube.xxx/iframe.php
 mostbet-az90.com/upload/images/ref%20progr/
 motchill.tel/caaffici9.gif
 motchill.tel/cafix99vn728X90.gif
-motherless.com/floater_iframe.php
 motogonki.ru/js/google_service.js
 motohigh.pl/wp-content/uploads/2023/02/banner-probuk.png
 motohigh.pl/wp-content/uploads/2023/03/baner_oponeo_lato.mp4
@@ -5310,6 +5429,7 @@ narto-drama.com/presence/heartbeat
 nasdaqfutures.org/wp-content/uploads/edcbdb/eeaafb.js
 naszemiasto.pl/ads/_uuid/?id=pubcid
 nate.com/stat/
+native.tportal.hr/black-friday/
 nativesurge.net/wp-content/uploads/csh/surge.js
 nativetimes.com/images/banners/
 natomanga.com/js/ads/
@@ -5407,15 +5527,18 @@ ngfiles.com/promos/
 ngontinh24.com/js/newsike.js
 ngs55.ru/api/metrics/
 nhentai.com/r34games.gif
+nhentai.to/ads/
 nhk.or.jp/mpulse/boomerang/
 nhutgg.io.vn/js/ads-blocked.js
 nicaraguahoy.info/Banners/
 nicovideo.jp/api/counter/
 nicovideo.jp/api/tkas_video_impression
+niemanlab.org/wordpress/wp-content/plugins/niemanlab-exit-popup/
 niestatystyczny.pl/wp-content/cache/autoptimize/js/autoptimize_single_2343f262534a03ee11866211f8a8792f.js
 nightlifeporn.com/restless-frost-
 niji-gazo.com/ads/
 niji-gazo.com/api/dmm/affiliate/
+nijiurachan.net/analytics/
 nike.com/assets/measure/data-capture/mc.js
 niketalk.com/gtag/
 nikkei.com/.resources/tracking/
@@ -5424,9 +5547,11 @@ nikktech.com/main/images/banners/
 nikonrumors.com/wp-content/uploads/2020/05/CaptureOne-Nikon-banner.jpg
 nineanime.com/files/js/ad_auto.js
 ninekon.com/spots/
+ninjaone.com/wp-content/themes/ninjaone/js/analytics/
 ninjashare.to/js/apr13-p-1.js
 ninjashare.to/js/oct8-3.js
 nitroflare.com/img/banners/
+nitter.space/js/ads.js
 nius.de/monitoring
 nlab.itmedia.co.jp/scripts/cx.js
 nmc.cn/npt/track/stat.js
@@ -5453,11 +5578,13 @@ novelgecesi.com/js/adblock.js
 novelhall.com/statics/default/js/position.js
 noz.de/cre-1.0/tracking/
 np-coburg.de/cms/hitcount
+nplus1.ru/image-new/header/subscription-autumn-alien.gif
 nrl.com/siteassets/sponsorship/
 nsandi.com/sites/all/themes/nsandi/js/webtrends_multitrack.js
 nsfwalbum.com/efds435m432.js
 nsfwr34.com/ad_schedule/
 nsnews.com/jsb/pushnotifications
+ntdeals.net/assets/js/google-ads.
 ntunhs.net/ad/
 ntunhs.net/js/tracker.js
 nu-bay.com/static/js/abb.js
@@ -5516,6 +5643,7 @@ odnaknopka.ru/stat.js
 odrama.net/images/clicktoplay.jpg
 odsyms15.com/impression?
 oeksound.com/pl/api/event
+offer-link.com/collect-click.php
 ogfap.com/_astro/AdContainer
 ogfap.com/_astro/AdContainer.
 ogfap.com/ad/
@@ -5546,6 +5674,7 @@ olympics.com/ddna-event-router/
 olympusbiblioteca.com/third-parties.js
 olympusxyz.com/_nuxt/CIJNsars.js
 omegascans.org/ads.js
+omegascans.org/spicybox-ad.mp4
 omezame.biz/wp-content/themes/buzzmake/js/modal.
 omguk.com/impression/
 omniture.chip.de/b/ss/
@@ -5554,6 +5683,8 @@ omt.shinobi.jp/tsumugi?location=
 on.aws/track?
 on.aws/tracking/event
 on.od.ua/wp-content/uploads/2021/01/tg-on-banner.png
+ondemand.st/js/xk7m9p2.js
+ondemand.to/js/xk7m9p2.js
 ondigitalocean.app/tracker.js
 onecount.net/onecount/oc_track/
 onejailbreak.com/site/modules/WebPush/
@@ -5670,6 +5801,7 @@ p11.techlab-cdn.com/collect
 pa.7w.ro/js/trk.js
 pac.talk.tv/track?
 packsmega.info/abs.js
+padovaoggi.it/~pixel?
 pagefly.io/pagefly/core/analytics.js
 pageinfo-k8s.motorsport.com/stat/
 pages03.net/WTS/event.jpeg?
@@ -5743,6 +5875,7 @@ payskip.org/banner
 payskip.org/sw.js
 paytr.com/securemetric/
 payza.com/images/banners/
+pazarama.com/event-collector-worker.js
 pbc.pagesix.com/p/nyp/pagesix/pb.js
 pbcdn1.podbean.com/fs1/site/images/spo/miiduu.gif
 pbd.yahoo.com/data/logs/benji
@@ -5759,6 +5892,7 @@ pcgames.de/bcommon/js/trckUtil
 pcgames.de/webservices/edash/
 pcgames.de/webservices/socialShareCount.php
 pcgameshardware.de/webservices/socialShareCount.php
+pcguide.com/wp-content/plugins/redefined-ads/
 pcnet.com.tr/?wordfence_logHuman=
 pcrl.co/js/jstracker.min.js
 pcwelt.de/js/amazon_tracking.js
@@ -5767,6 +5901,7 @@ pd5sngsre3.net/g/hn.js
 pdfcrowd.com/pls/api/event
 pdmntn.com/popups
 peachjohn.co.jp/StaffContent/assets/js/staffstart-analytics.js
+peachr.tv/api/spot/
 pearos.xyz/assets/adblock-detector.js
 pecetowicz.pl/uploads/monthly_2022_08/hostido.webp
 peek-cloppenburg.at/assets/js/3rdparty/tags.tiqcdn.com/utag.js
@@ -5825,6 +5960,8 @@ picsman.ai/jrnl/
 pictoa.com/224.js
 pictoa.com/31.js
 picuki.com/app/assets/js/web-push/
+piknova.com/sponsor-images/
+piknova.com/sponsor?
 pimpandhost.com/mikakoki/
 pimpandhost.com/mikakoku/
 pimpandhost.com/site/trending-banners
@@ -5975,6 +6112,7 @@ pornbest.org/site/stat?
 porncoven.com/clientscript/popcode_
 porncoven.com/files/aichat.gif
 porndd.com/static/js/popunder-inject.js
+porndiff.com/api/vixee/
 porndig.com/sw33.js
 porndoe.com/banner/
 porndoe.com/sitePreRoll/
@@ -6124,6 +6262,7 @@ pravda.com.ua/push/push.js
 pravilamag.ru/_stat/
 pregchan.com/.static/pages/dlsite.html
 preis24.de/js/webtrekk.js
+preprints.org/frontend/banners
 presearch.com/tiles
 press-start.com/affgames/
 press.moviewalker.jp/assets/images/mailmagazine_
@@ -6195,6 +6334,7 @@ ps.azurewaf.microsoft.com/event
 ps.eyeota.net/pixel
 ps0z.com/300x250b
 psarips.com/tools.js
+psdeals.net/assets/js/google-ads.
 psdkeys.com/uploads/banner_
 psr.staticbg.com/rum/monitor.min.js
 pub.javwide.com/UN4DlQ5.js
@@ -6219,6 +6359,7 @@ punishworld.com/prerolls/
 puntocellulare.it/push/push_modal.asp
 puntodebreak.com/themes/sami/js/optimized/add_event_analytics_clic_mdba.js
 puporn.com/xahnqhalt/
+puregirl.tv/api/ads
 purevpn.com/affiliates/
 purexbox.com/javascript/gn/prebid-
 pururin.to/assets/js/pop.js
@@ -6328,6 +6469,7 @@ rapidvideo.is/genads.php
 rarejob.com/cms/wp-content/themes/awaken/js/fix-banner.js
 rasin.tech/heatmap-
 rasin.tech/scroll-logs/
+raspi-tutorials.com/wp-content/plugins/halfdata-green-popups/
 rat.xxx/blsrv/
 rat.xxx/rpi/rat.js
 rat.xxx/sofa/
@@ -6399,6 +6541,7 @@ redfast.com/ping/
 redgifs.com/assets/js/goCtrl
 redhdtube.xxx/tmp/
 redirect.prod.experiment.routing.cloudfront.aws.a2z.com/x.png
+redpocket.com/js/trackweb.js
 redscores.com/images/bns/
 redscores.com/slot/render/
 redtube.com/_xa/
@@ -6451,6 +6594,7 @@ restaurantguru.com/log.php
 resultspage.com/js/sli-spark.js
 retargetapp.com/pixel.js
 retently.com/api/remote/tracking/
+retrovault.ch/assets/js/rv-guard.js
 returnofreckoning.com/forum/styles/dawar/template/js/ror.js?
 revistamundodiners.com/wp-content/plugins/goal-tracker-ga/public/js/wp-goal-tracker-ga-public.js
 revive-chat.io/js/tracking-min.js
@@ -6460,6 +6604,7 @@ revopoint3d.com/api/collect
 rewe.de/api/xrd/performance
 rewe.de/api/xrd/web-vitals
 rezka.ag/setinfo/
+rf.nfl.com/ping/
 rf4-stat.ru/js/adblock.js
 rfk.finishline.com/api/event-rfkj/
 rft.gg/images/sponsors/
@@ -6479,6 +6624,7 @@ rihappy.com.br/api/sessions?items
 rintor.space/t2632cd43215.js
 riotgames.com/m.gif
 rivnepost.rv.ua/wp-admin/admin-ajax.php?action=rbcollect
+rivo.vin/rivo-stealer/
 rlsnet.ru/js/statistics/
 rmc-cx.api.rakuten.co.jp/v3/web/events
 rmf24.pl/j/videojs/ad-setup.js
@@ -6494,6 +6640,7 @@ rokt.com/v1/events
 rokt.com/v2/metrics
 roku.com/api/v1/addressability/heartbeat
 rollercoin.com/static/img/referral/banners
+rome2rio.com/api/json/LogCoreWebVitals
 rondoniaovivo.com/imagensPublicidades/
 roomie.tw/metrics
 roomvo.com/services/event/
@@ -6506,6 +6653,7 @@ rpds-download.com/ir/protector.js
 rpds-download.net/scripts/mcfilmes.js
 rpgrussia.com/js/GG/optimal.mini.js
 rpl-static.b-cdn.net/rpl-cdn/scripts/gtm/gtmGA.js
+rrr.org.au/ads.json
 rs.20m.es/js2/third-parts/criteo.js
 rs.aoxx69.net/image/banner/
 rs.mail.ru/bulkstat/
@@ -6527,6 +6675,7 @@ rubias19.com/trackeo/
 rudderstack.com/v1/batch?writeKey=
 ruedux.com/code/script/
 rugbypass.com/api/tracking/
+rule34.gg/static/scripts/ads.min.js
 rule34.paheal.net/stat.txt
 rule34.us/ad.html
 rule34.xxx/images/pro.png
@@ -6549,6 +6698,7 @@ rusopen.com/img/default/noblock.png
 russianfood.com/js/informb_stat.core.js
 ruwiki.ru/api/ruwiki/rest/metrics/
 ruxox.ru/js/plears.js
+rxless.com/beacon/
 rynekinfrastruktury.pl/xml/wklejka.xml
 rzd-partner.ru/events/
 s-cdn.anthropic.com/s.js
@@ -6556,6 +6706,7 @@ s-cdn.phonearena.com/js/ops/taina.js
 s.aimg.sk/livemonitor/js/aztracker.js
 s.axon.ai/pixel.js
 s.cdin.me/i.php
+s.cdn.gcprivacy.net/gcid_s.min.js
 s.click.aliexpress.com/af_pixel.htm
 s.d.adup-tech.com/services/track.js
 s.ensonhaber.com/assets/js/lib/esh-tag-v5.js
@@ -6580,6 +6731,7 @@ s.turkiyegazetesi.com.tr/s/js/stats.js
 s.yimg.com/av/yap/ga/yap.js
 s.yimg.com/cx/pv/perf-vitals_
 s.yimg.com/du/site/pqhdvmrpsxksshgt.js
+s.yimg.com/du/site/prddyyadcpnmcfay.js
 s.yimg.com/dy/readmo-pixel.js
 s.yimg.com/jk/aabd/prod/adblockerdetector.umd.js
 s.yimg.com/ss/analytics3.js
@@ -6651,6 +6803,7 @@ satking.de/images/banners/
 saturnus.app/Anuncio
 save-editor.com/b/in/ad/
 savefiles.com/js/noadblocker.js
+savefiles.com/sf7k29x4.js
 savefrom.net/build/js/basicMetricsTracking.js
 savefrom.net/build/js/chunk~popup
 savefrom.net/build/js/experimentLoader.js
@@ -6666,6 +6819,7 @@ sc.g-cdn.net/tracker-i/main.js
 sc.g-cdn.net/tracker/gsms.js
 sc.r7.com/ads/ad.js
 sc.r7.com/r7/js/adPartner.min.js
+scanwp.net/js/exit-popup.js
 scatboi.com/banner/
 scatxxxporn.com/static/images/banners/
 scheels.com/metrics/
@@ -6699,6 +6853,7 @@ script.gmarket.co.kr/js/mobile/main/common/montelena.js
 script.wikia.nocookie.net/fandom-ae-assets/odyssey/ad-engine/production/main.js
 script.wikia.nocookie.net/fandom-ae-assets/odyssey/prebid/production/main.js
 scripts.adeqmedia.com/master.js
+scripts.dkmedia.now.sh/popunders/
 scripts.dkmedia.vercel.app/popunders/
 scripts.finanzen.net/Content/Scripts/user/google-tag-manager-head.js
 scripts.rubiconredirect.com/scripts/vk_lightinthebox.js
@@ -6718,9 +6873,11 @@ sdk.k-words.io/script.js
 sdk.nsureapi.com/sdk.js
 seaart.ai/log/
 seafood.media/fis/shared/banner.asp?
+search.11st.co.kr/js/searchWebFront/search/public/rakeLog-mobile-search.js
 search.brave.com/api/ads/
 search.brave.com/serp/v1/static/serp-js/paid/
 search.brave.com/serp/v1/static/serp-js/shopping/
+search.check24.de/tag.gif
 search.yahoo.com/beacon
 searchbooster.net/scripts/tracker/
 searchencrypt.com/public/amzBanner.png
@@ -6763,6 +6920,7 @@ sentinel.defacto.com.tr/api/Tracking/
 seotoolset.com/pathmaps.
 seoul.co.kr/weblog/
 sephora.com/js/ufe/isomorphic/thirdparty/fp.min.js
+ser-46-host.store/v1/megamax-98412-tag.js
 sermonaudio.com/images/sponsors/
 serv.tooplay.com/analyse
 serv2.tooplay.com/b.gif
@@ -6847,6 +7005,7 @@ sharecast.ws/cum.js
 sharecast.ws/fufu.js
 sharecast.ws/p.js
 sharkyporn.com/img/11490.gif
+shasetsu.jp/metrics.js
 shazam.com/services/metrics/
 shazoo.ru/pixel/
 sheee.co.il/js/walla.js
@@ -6974,6 +7133,7 @@ sluts.wtf/static/ad/
 slysoft.com/img/banner/
 smaero.jp/advimg/
 smaero.jp/js/access.js
+smailpro.com/img/smailpro.com/banners/
 smailpro.com/js/chunks/aff_a.js
 smailpro.com/js/chunks/detect_adblock.js
 smallpdf.com/build/track-js.js
@@ -7083,6 +7243,7 @@ spdn.splice.com/next-integrations/integrations/google-tag-manager/
 spdn.splice.com/next-integrations/middleware/analytics.
 spechy.live/spechyAnalytics/spcwganalytic.js
 special.janbari.com/a/js/a.js
+speedof.me/api/uc.php
 speedporn.net/iamfront.js
 speedporn.net/wp-content/themes/retrotube/nex1.js
 speedrun.com/bluepill.js
@@ -7100,7 +7261,6 @@ sport.be/javascripts/tracking/counterassets.js
 sport.ru/app/web/push.js
 sport365.live/awrapper/
 sportal.de/js/cf.analytics.js
-sportcast.life/img/ali3.png
 sportlemon24.com/img/301.jpg
 sportowebeskidy.pl/static/thumbnail/bananer/
 sportrecs.com/redirect/embed/
@@ -7189,6 +7349,7 @@ startuphub.ai/api/promotions
 starwank.com/api/
 starwank.com/bump/
 stat.cloud-messenger.net/js/push_notification.js
+stat.i3.dmm.com/plus/tracking.js
 stat.tildaapi.com/event/
 static-cdn.arte.tv/static/analytics/
 static-cdn.scdkey.com/mall/js/common/subscription.js
@@ -7241,6 +7402,7 @@ static.files.bbci.co.uk/ws/simorgh-assets/public/static/js/reverb/
 static.fnnews.com/resources/w/statics/fn-staticsV2.js
 static.folha.com.br/paywall/
 static.folha.uol.com.br/folha/js/push/
+static.foxnews.com/static/isa/app/lib/VisitorAPI.orig.js
 static.foxnews.com/static/leap/sites/fnc/metrics.js
 static.freevideo.cz/static/prbn/
 static.game-state.com/js/bot.js
@@ -7286,6 +7448,7 @@ static.read.tools/stats.min.js
 static.rebelboost.com/tracking/
 static.rendeljkinait.hu/plugins/rendeljkinait-base-setup/widgets/package-tracking-widget/
 static.republicworld.com/assets/js/ads.min.js
+static.revechat.com/widget/scripts/analytics/
 static.sbsdlab.co.kr/common/gtag/
 static.searchiq.co/t/pxl.gif
 static.selfpua.com/mnpw.js
@@ -7365,6 +7528,8 @@ stats.bio.link/api/event/pageView?
 stats.mopo.de/cntcc
 stats.pcsg-server.de/js/
 stats.publitas.com/publitas-stats/track
+stats.thuisarts.nl/piwik.php
+stats.thuisarts.nl/plugins/HeatmapSessionRecording/
 status.tbank-online.com/front/log/
 stavka.tv/metrika/watch.js
 stavka.tv/post-affilate-pro.js
@@ -7436,7 +7601,6 @@ stream2watch.org/images/watch_now_button.gif
 stream2watch.ws/frames/fp2/index.php
 streambolt.tv/js2/
 streambtwp.b-cdn.net/aclib.js
-streamcash.to/js/detect.js
 streamcash.to/js/rtc.js
 streamcr7.com/footyshoes.gif
 streamed.pk/static/rainbet3.webp
@@ -7453,6 +7617,8 @@ streams.bestbuy.com/customer/web-streams/v1/events/cj-page-visits
 streams.tv/js/slidingbanner.js
 streamsport.pro/ads/
 streamverde.net/core-metrics.js
+strike.fox.com/static/fnc/video/Amazonbidder.js
+strike.fox.com/static/fnc/video/Prebidbidder.js
 stripchat.com/api/external/
 stripe.com/?event=
 striptube.net/images/
@@ -7475,6 +7641,7 @@ subscribe.washingtonpost.com/acquisition/views/tracking
 subserieshd.com/banner/
 subserieshd.com/show/ads.js
 substrate.office.com/search/api/v1/events
+subterra.run/probe.js
 subtitlebank.net/2.gif
 subtitledb.org/js/adblockcheck.js
 subtitletools.com/images/nord/nordvpn-banner.jpg
@@ -7549,8 +7716,10 @@ sweeva.com/images/banner250.gif
 swiatkoni.pl/file/Banner_
 swing-zone.com/templates/base/PS_G_PU3.js
 swncdn.com/zcast/oneplace/ads/
+swr3.de/assets/js/swr3-whatsapp-channel.min.js
 swurve.com/affiliates/
 syl.ru/misc/js/global/tracker.js
+symbaloo.com/static/banners/
 syndication.x.com/i/jot/
 synonimy.pl/s/adsModal.js
 synthira.ru/templates/Synthira/images/newbanner
@@ -7615,6 +7784,7 @@ tarjetaroja-tv.net/js/xnotificationbar.js
 tarjetarojaonline.net/plug.php
 tarnow.net.pl/uploads/advert/
 tashanmp3.com/api/pops/
+tatilbudur.com/Q8RLK3/
 tavriav.ua/monitoring
 taz.de/count/
 tb.beeline.ru/Scripts/App/AnchorCompiled.min.js
@@ -7623,6 +7793,7 @@ tbib.org/gaming/
 tbib.org/tbib.
 tblr.pl/dyna/s.js
 tbs.co.jp/js/gaaddons/
+tcafe21.com/plugin/perf/
 tchibo.de/prof/js?event
 tcloudbase.com/access?
 tdpri.com/render-ad.php
@@ -7636,6 +7807,7 @@ techblog.sdstudio.top/wp-content/uploads/2022/06/intuitive
 techbook.de/content/themes/ms-wpt-books/dist/js/notification.min.js
 techcentral.ie/wp-content/plugins/wpsite-background-takeover
 techclips.net/jqueri.php
+techcommall.com/backpg/add_visit_log.cm
 techlore.tech/public/ghost-stats.min.js
 technologynetworks.com/ApprovedGuid/
 techonthenet.com/javascript/pb.js
@@ -7670,6 +7842,7 @@ telegramlinksgroup.xyz/ads
 teleqraf.com/informers/
 teleskop-by.org/wp-content/uploads/2020/09/youtube5.jpg
 telesputnik.ru/bitrix/templates/tsp_new/js/script.js
+telewebion.faina.ir/v1/ads/
 tellows.jp/ping.php?p=
 teltarif.de/cgi-bin/jswarn
 teltarif.de/scripts/ttt.js
@@ -7715,7 +7888,9 @@ tetori.link/share/js/scenario.js
 tetori.link/share/js/tracking.js
 textbinn.com/left-ad.gif
 textlinks.com/images/banners/
+textmatchcut.app/ad-gate.js
 thanks.viewfr.com/webroot/ads/adsterra/
+the-avatar.lol/api/pult/
 the-race.com/.ghost/analytics/
 the-sun.com/assets/optimizely/
 theatlantic.com/assets/static/theatlantic/img/sherlock.gif?
@@ -7723,6 +7898,7 @@ theatlantic.com/packages/adsjs/ads.min.js
 theautopian.com/content/plugins/jzl-autopian/js/htl-ad-placement.js
 theautopian.com/content/plugins/jzl-core/core/tags/js/events.js
 theav.xyz/anyalytics
+thebanks.eu/img/partners/
 thebell.io/o4e1/
 thebestshemalevideos.com/images/visuals
 theboobsblog.com/trades.html
@@ -7740,6 +7916,7 @@ thefreedictionary.com/_/tr.ashx?
 thefreedictionary.com/_/track.ashx?r=
 thefreesite.com/nov99bannov.gif
 thegamer.com/strpixel.png?
+thegay.com/static/da/
 thegay.com/static/tf/videos.gjmpa.json
 thegay.porn/gdtatrco/
 theguru.co.kr/weblog/gtracker.php
@@ -7835,8 +8012,10 @@ tktube.com/adlib/
 tlctv.com.tr/ajax/item/hitImage?
 tlctv.com.tr/assets/default/images/pixel.gif
 tlh.gedidigital.it/tlh-debug/
+tls-cn-beijing.volces.com/WebTracks?
 tm-awx.com/pageview
 tmgrup.com.tr/videojs/js/lib/streamsense.min.js
+tmncdn.io/vast/
 tmobile.15gifts.com/wizard/track.html
 tmohentai.com/nb/
 tmp.argusplatform.com/js/wid.tracker.js
@@ -7853,10 +8032,12 @@ tof.perfectworld.com/public/js/stat.js
 toho-u.ac.jp/common/js/ga_tracking.js
 toiassets.indiatimes.com/assets/CustomNotificationPromptLoader.
 tokbox.com/prod/logging/
+tokenpost.kr/tracking/ajax/
 tongabonga.com/nudegirls
 tonkosti.ru/JS/statistic.php
 tonxton.com/sp-ad/
 toolbaz.com/assets/js/unblock.js
+tools.finanztip.de/track/
 tools.lifeselector.com/banners/js/banner-controller.min.js
 tools.mamotoja.pl/files/js/ado.js
 tools.party.pl/files/js/ado.js
@@ -7876,6 +8057,7 @@ topescort.com/static/bn/
 topfaps.com/tantaly4.gif.mp4
 tophentaicomics.com/istrippers.jpg
 tophentaicomics.com/pop.js
+topic.ykt.cbern.com.cn/web/ncet-xedu/tracker/track_default_config.js
 toplessrobot.com/wp-content/themes/smart-mag-child/js/vmg-ads.js
 topshop.com/wcsstore/ConsumerDirectStorefrontAssetStore/images/trans_pixel.gif
 topsporter.net/wp-content/plugins/wptqn
@@ -7965,7 +8147,6 @@ travelweekly.co.uk/AfoCampaign/
 trees.com/rtb
 trefoil.tv/adb/promo.js
 trend.az/templates/adv/
-trend48.st/adcash-auto.js
 trendmd.com/events
 trendyol.com/Resources/Scripts/Libs/EventCollector/eventcollector
 trendyol.com/__gc.gif?
@@ -8074,6 +8255,7 @@ tutorialsteacher.com/content/images/ef-ext.jpg
 tuttotech.net/wp-content/plugins/ta2022-plugin-adblock/
 tv-tokyo.co.jp/index/scatalyst/
 tv.terbit21.app/client.php
+tv3.lt/Uploads/image/TOP-7bet/
 tvbarata.club/ads/
 tvchosun.com/dhitlog/
 tvgente.com/adsover/
@@ -8110,11 +8292,13 @@ typuje.pl/rectangle
 tzassets.b-cdn.net/static/js/promo.js
 u.stmedia.click/script.js
 ua.financialexpress.com/personlization-sdk.min.js
+uadforum.com/community/images/ua_ads/
 uapi.production-public.tubi.io/datascience/logging
 uber.com/go/_events
 uber.com/v2/_events
 ubereats.com/_events
 ubm-us.net/oas/nativead/js/nativead.js
+ubt-sgp.travix.com/bee/collect
 ubuntugeek.com/images/ubuntu1.png
 ucam.xxx/banners/
 ucankus.com/inc/hhit.asp
@@ -8176,6 +8360,7 @@ unleash-edge-prod.penpencil.co/api/frontend/client/metrics
 unlimplay.com/vast-resolve.php
 unmoor.com/config.json
 unpkg.com/@textback/notification-widget
+unpkg.com/analytics-plugin-trackable
 unpkg.com/videojs-vast-vpaid@
 unpkg.com/web-vitals
 unsplash.com/nabc
@@ -8218,9 +8403,13 @@ upstream.to/js/kalturaup.js
 uptostream.com/assets/ads.xml
 uptostream.com/assets/coinif.php
 uq.force.com/auraAnalytics
+uqload.vc/58228/m7j7j669.js
+uqload.vc/7g6m8/8g4h3mhm.js
+uqload.vc/player/jw8/vast.js
 ura-inform.com/img/ludynaroky2018.gif
 urgayporn.com/bn/
 urlcut.ninja/static/nab.js
+urlrating.com/rainbow/master-js
 urlscan.io/stats
 urlshortpro.com/wp-content/plugins/adblock-detector/
 us-central1-affilimate.cloudfunctions.net/tracking_
@@ -8285,6 +8474,10 @@ vc.ru/booster/daily/hits
 vc.ru/hit
 vc.ru/px.gif
 vclock.com/info/hac.php
+vdrama.fans/assets/cinema-monetize.js
+vdrama.fans/js/vd-ad-config.js
+vdrama.fans/js/vd-analytics.js
+vdrama.fans/js/vd-playback-check.js
 vecer.com/js/remp.js
 veck.io/ads/
 vecteezy.com/dmpu/
@@ -8295,6 +8488,7 @@ venea.net/web/ab_message
 ventunotech.com/beacon/
 veo-hentai.com/wp-content/plugins/veohentai/popunder-unificado.js
 veporn.com/api/vast-proxy
+verbraucherzentrale.de/plugins/HeatmapSessionRecording/
 vercanalestv.com/ad300.html
 vercanalestv.com/publimia.html
 verepeliculas.com/dowload/MusicaBANNER.gif
@@ -8319,8 +8513,11 @@ vidazoo.com/aggregate
 vidazoo.com/event/
 vidcrunch.com/api/adserver/
 video-library.showheroes.com/player/ad_tag?
+video.dmm.co.jp/js/tracking.min.js
 video.google.com/api/stats/
 video.pemersatu.org/wp-content/cache/autoptimize/js/autoptimize_single_
+videocardz.com/wp-content/plugins/vc-views/
+videocardz.com/wp-content/plugins/vc-views/js/vc-views.js
 videocdn.click/zzht.php
 videojav.com/sw.js
 videosdesuavizinha.com/videosdesuavizinha.com.js
@@ -8335,6 +8532,7 @@ vidlink.pro/api/adcash
 vidlink.pro/api/mercury
 vidlink.pro/api/newcash
 vidlink.pro/api/venus
+vidload.online/anti-adblock.js
 vidmoly.me/dl.php
 vidmoly.me/log.php
 vidmoly.me/metric.php?
@@ -8367,6 +8565,7 @@ vipergirls.to/clientscript/poptrigger_
 vipergirls.to/files/se.gif
 vipergirls.to/t2090e8e7600v3.js
 viptube.com/player_right_ntv_
+virality.social-api.me/v2/events/
 viralize.tv/t-bid-opportunity/
 viralize.tv/track/
 virool.com/widgets/
@@ -8561,6 +8760,7 @@ wheelify-front.carecart.io/postimpression
 whenisgood.net/static/pics/ycbm-ad.jpg
 where-to-buy.co/libraries/ca/tracking/
 whirlpool-cdn.thron.com/shared/plugins/tracking/current/sp.js
+whispersinthecorridors.in/api/ads/
 whistleout.com.au/track?u=
 whitepages.com/api/log-
 whitepages.com/static/dist/setupGaConfig.js
@@ -8595,6 +8795,8 @@ windowscentral.com/sites/all/modules/mbn_offers/
 windowspro.de/stats/mto.js
 winfuture.de/ajax/count
 winfuture.de/ajax/pixel
+winfuture.de/ajax/zs
+winfuture.de/wfk/?id=GTM-
 wing.kmplayer.com/cache/json/kmp_tvbox.json
 winpbn.com/redirect/
 winporn.net/ajax/get_models?videoId=
@@ -8605,6 +8807,7 @@ wish.com/api/experiments/record-assignment-metrics
 wish.com/api/log/
 wish.com/api/mobile/log-
 wishabi.com/track.gif
+wispbyte.com/client/api/analytics/
 wispbyte.com/client/scripts/wisp-cmp-bridge.js
 wistia.com/assets/external/googleAds.js
 witalfieldt.com/redirect?
@@ -8700,6 +8903,7 @@ xapi.ozon.ru/api/logs-gateway/
 xapi.ozon.ru/api/logs-shredder/
 xapi.ozon.ru/perf-metrics-collector/
 xbabe.com/xb_north.js
+xbdeals.net/assets/js/google-ads.
 xbjav.com/asset/js/vast.js
 xbokepfb.co/andreaz.js
 xbooru.com/ex.js
@@ -8720,6 +8924,7 @@ xeberle.com/banner/
 xeberler.az/ckfinder/userfiles/images/
 xeberler.az/new/960x100/960x100.html
 xeberler.az/new/images/eventsbanner.jpg
+xeon-e5450.ru/img/tg_welcome.png
 xfree.com/api/banner/
 xfuckonline.com/eureka
 xfuckonline.com/js/show_adv.js
@@ -8729,6 +8934,7 @@ xgaytube.tv/stats.gif
 xgirls.agency/pg/c/
 xgp.pl/wp-content/themes/asona-child-theme/scripts/ga-script.js
 xgroovy.com/bid?
+xgroovy.com/nFXDnuD7XV5Abih9/
 xgroovy.com/static/js/initsite.min.js
 xgroovy.com/static/js/script.js
 xhamster.com/stats/
@@ -8787,6 +8993,7 @@ xtraffix.com/ads/
 xtrasize.pl/banner/
 xtremetop100.com/images/UWSidebanner.gif
 xtremetop100.com/images/right_adspot2.jpg
+xtusubs.com/wpp/img/rux37ex29kmf1.gif
 xvideos.com/zoneload/
 xvideos.es/zoneload/
 xvideos.name/istripper.jpg
@@ -8811,6 +9018,7 @@ xxxdl.net/nothing.aspx?
 xxxextreme.org/Gfr4jkFh.
 xxxfatclips.com/func.js
 xxxfatclips.com/images/undbn.gif
+xxxfetish.tube/new_static/video/spicy-box.
 xxxfetish24.com/helper/tos.js
 xxxfiles.com/sw.js
 xxxmaturevideos.com/ab_bl.php
@@ -8859,6 +9067,7 @@ yalispor.com.tr/u966/
 yamatogokoro.jp/inbound/wp-content/uploads/2021/06/bannar_side_mail_4.png
 yandex.com/ads/system/context.js
 yandex.ru/ads/zen_audit
+yandex.ru/static-mon/event
 yandexcdn.com/ajax.php
 yanmaga.jp/viewer/banner.html
 yansk.ru/counter/
@@ -8952,6 +9161,7 @@ yvesrocher.com.tr/images/js/coremetrics.js
 yvesrocher.com.tr/images/js/tracking
 yxshufang.com/public/060819.js
 z-shops.eu/banner
+z.calcalist.co.il/mvc/long/2019/CtechNewsletter/
 z.cdn.turner.com/analytics/cnnvan/jsmd.min.js
 z0r.de/inc/adb.js
 za.gl/external/prizesmodule/js/prize.local.js
